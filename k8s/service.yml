@@ -5,7 +5,7 @@ metadata:
 spec:
   type: ClusterIP
   selector:
-    app: demo-web-broken
+    app: demo-web
   ports:
     - name: http
       port: 80
